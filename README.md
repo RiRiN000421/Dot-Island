@@ -1,4 +1,4 @@
-# Dot Island 1.0.0
+# Dot Island 1.0.2
 
 [English](#english) · [日本語](#日本語)
 
@@ -8,11 +8,11 @@ Skip a track or check who's calling without leaving your current app. Dot Island
 
 ### Installation
 
-1. Open the [latest release](https://github.com/RiRiN000421/Dot-Island/releases/latest). Under **Assets**, download **DotIsland-1.0.0.apk**. The source code archives are not installers.
+1. Download [DotIsland-1.0.2.apk](https://github.com/RiRiN000421/Dot-Island/releases/download/v1.0.2/DotIsland-1.0.2.apk).
 2. Open the APK on a device running Android 8.0 or later.
 3. During setup, review why Dot Island requests permission to display over other apps and access notifications. If your device restricts a permission, features that rely on it will be unavailable.
 
-To update, install the latest APK from this repository.
+If you have 1.0.0, open the APK to update in place. For future updates, go to **System settings → Software update** and confirm installation in Android.
 
 ### Using Dot Island
 
@@ -39,11 +39,11 @@ Dot Island is an independent, unofficial app. It is not affiliated with Nothing 
 
 ### インストール
 
-[最新版をダウンロード](https://github.com/RiRiN000421/Dot-Island/releases/latest) → Assets から **DotIsland-1.0.0.apk** を選んでください。Source code の ZIP はインストール用ではありません。
+[DotIsland-1.0.2.apk をダウンロード](https://github.com/RiRiN000421/Dot-Island/releases/download/v1.0.2/DotIsland-1.0.2.apk)して開いてください。
 
 - Android 8.0 以上が対象です。端末やOSによって利用できる機能は異なります。
 - 画面上部の表示と通知アクセスについて、初回設定で用途を確認してください。端末の制限で許可できない場合は、該当機能は利用できません。
-- 更新時は同じ配布元の新しいAPKをインストールしてください。
+- 1.0.0 からは上の APK で上書き更新してください。次回からは「システム設定 → ソフトウェアアップデート」で更新を確認し、Android の画面でインストールを承認できます。
 
 ### 使い方
 
