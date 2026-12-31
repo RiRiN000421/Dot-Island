@@ -2,13 +2,9 @@
 
 [English](#english) · [日本語](#日本語)
 
-![Dot Island 1.0.0 music player preview](DotIsland-1.0.0.png)
-
 ## English
 
 Skip a track or check who's calling without leaving your current app. Dot Island brings music controls, incoming calls, charging status, and notifications to the top of your Android screen.
-
-The image is a mockup. The song title, artist name, and album art were created for this preview.
 
 ### Installation
 
@@ -40,8 +36,6 @@ Dot Island is an independent, unofficial app. It is not affiliated with Nothing 
 ## 日本語
 
 音楽を聴きながら、次の曲へ。作業を続けながら、着信を確認。Dot Island は、画面上部に再生中の曲や着信、充電状況などをまとめる Android アプリです。
-
-画像は機能のイメージです。楽曲名・アーティスト名・ジャケットは説明用の創作です。
 
 ### インストール
 
