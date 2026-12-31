@@ -1,4 +1,4 @@
-# Dot Island 1.0.5
+# Dot Island 1.1.0
 
 [English](#english) · [日本語](#日本語)
 
@@ -8,11 +8,13 @@ Skip a track or check who's calling without leaving your current app. Dot Island
 
 ### Installation
 
-1. Download [DotIsland-1.0.5.apk](https://github.com/RiRiN000421/Dot-Island/releases/download/v1.0.5/DotIsland-1.0.5.apk).
+1. Download [DotIsland-1.1.0.apk](https://github.com/RiRiN000421/Dot-Island/releases/download/v1.1.0/DotIsland-1.1.0.apk).
 2. Open the APK on a device running Android 8.0 or later.
 3. During setup, review why Dot Island requests permission to display over other apps and access notifications. If your device restricts a permission, features that rely on it will be unavailable.
 
 If you have 1.0.0, open the APK to update in place. For future updates, go to **System settings → Software update** and confirm installation in Android.
+
+Under **Design**, select **Compact size** and turn off **Integrate with camera** to place the player below the camera. For missing SoundCloud artwork, Dot Island may request the image from SoundCloud’s image servers, which receive your IP address and the image URL.
 
 Daily GitHub checks are enabled by default when notifications are allowed. Disable them under **System settings → Software update**. Enable **Design → Always show Island** to keep the capsule visible while idle.
 
@@ -41,11 +43,13 @@ Dot Island is an independent, unofficial app. It is not affiliated with Nothing 
 
 ### インストール
 
-[DotIsland-1.0.5.apk をダウンロード](https://github.com/RiRiN000421/Dot-Island/releases/download/v1.0.5/DotIsland-1.0.5.apk)して開いてください。
+[DotIsland-1.1.0.apk をダウンロード](https://github.com/RiRiN000421/Dot-Island/releases/download/v1.1.0/DotIsland-1.1.0.apk)して開いてください。
 
 - Android 8.0 以上が対象です。端末やOSによって利用できる機能は異なります。
 - 画面上部の表示と通知アクセスについて、初回設定で用途を確認してください。端末の制限で許可できない場合は、該当機能は利用できません。
 - 1.0.0 からは上の APK で上書き更新してください。次回からは「システム設定 → ソフトウェアアップデート」で更新を確認し、Android の画面でインストールを承認できます。
+
+「デザイン」で「コンパクトサイズ」を選び、「カメラと一体化」をオフにすると、カメラの下に従来の横長プレーヤーを表示できます。SoundCloudのジャケット画像がない場合、画像配信サーバーから取得することがあります。
 
 通知を許可すると、初期設定では約1日1回GitHubに接続して更新を確認します。「システム設定 → ソフトウェアアップデート」で停止できます。「デザイン → Islandを常に表示」で待機中も表示できます。
 
