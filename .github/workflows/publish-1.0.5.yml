@@ -1,0 +1,25 @@
+name: Publish Dot Island 1.0.5
+on:
+  push:
+    branches: [release-1.0.5]
+    paths: [.github/workflows/publish-1.0.5.yml]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify and publish signed APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          echo 'fdcf2168028cc3940a5d457476350a1a1f6559a032e77cda785866fc65a2ed13  DotIsland-1.0.5.apk' | sha256sum -c -
+          gh release create v1.0.5 DotIsland-1.0.5.apk --title 'Dot Island 1.0.5' --notes-file RELEASE.md --target "$GITHUB_SHA" --latest
+          mkdir check
+          gh release download v1.0.5 -p DotIsland-1.0.5.apk -D check
+          cmp DotIsland-1.0.5.apk check/DotIsland-1.0.5.apk
