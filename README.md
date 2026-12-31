@@ -1,4 +1,4 @@
-# Dot Island 1.1.1
+# Dot Island 1.2.0
 
 [English](#english) · [日本語](#日本語)
 
@@ -8,7 +8,7 @@ Skip a track or check who's calling without leaving your current app. Dot Island
 
 ### Installation
 
-1. Download [DotIsland-1.1.1.apk](https://github.com/RiRiN000421/Dot-Island/releases/download/v1.1.1/DotIsland-1.1.1.apk).
+1. Download [DotIsland-1.2.0.apk](https://github.com/RiRiN000421/Dot-Island/releases/download/v1.2.0/DotIsland-1.2.0.apk).
 2. Open the APK on a device running Android 8.0 or later.
 3. During setup, review why Dot Island requests permission to display over other apps and access notifications. If your device restricts a permission, features that rely on it will be unavailable.
 
@@ -24,7 +24,7 @@ Daily GitHub checks are enabled by default when notifications are allowed. Disab
 
 - **Music** — Tap the Island to open playback controls. Tap the album art to open your music app.
 - **Calls** — The Island expands when it detects an incoming call. Answer and decline buttons appear when the calling app provides them.
-- **Notifications** — Choose which apps to show under **Displayed apps → Supported apps**. The information available depends on the app sending the notification.
+- **Notifications** — Choose which apps to show under **Displayed apps → Supported apps**. Tap a supported notification to open its app, or hold and release the main compact notification to preview it. Content depends on the sending app. LINE MUSIC and Amazon Music are listed under **Music** only, with separate switches for notifications and playback.
 - **Design** — Choose Black or Liquid Glass. Under **Position & size**, align the Island with a centered or top-left camera cutout.
 
 The standard Island appears in portrait mode while your phone is unlocked. Compatibility varies by device, Android version, and app. Enable burn-in protection if you keep the Island visible for long periods.
@@ -45,7 +45,7 @@ Dot Island is an independent, unofficial app. It is not affiliated with Nothing 
 
 ### インストール
 
-[DotIsland-1.1.1.apk をダウンロード](https://github.com/RiRiN000421/Dot-Island/releases/download/v1.1.1/DotIsland-1.1.1.apk)して開いてください。
+[DotIsland-1.2.0.apk をダウンロード](https://github.com/RiRiN000421/Dot-Island/releases/download/v1.2.0/DotIsland-1.2.0.apk)して開いてください。
 
 - Android 8.0 以上が対象です。端末やOSによって利用できる機能は異なります。
 - 画面上部の表示と通知アクセスについて、初回設定で用途を確認してください。端末の制限で許可できない場合は、該当機能は利用できません。
@@ -61,7 +61,7 @@ Dot Island is an independent, unofficial app. It is not affiliated with Nothing 
 
 - **音楽**　Islandをタップして再生操作を開き、ジャケットをタップすると再生元アプリへ移動できます。
 - **着信**　着信として認識した通知を拡大します。応答・拒否は通知元が対応する場合に使えます。
-- **通知**　「表示アプリ」→「対応アプリ一覧」でアプリ別に切り替えられます。通知の分類や内容は通知元の仕様によって変わります。
+- **通知**　「表示アプリ」→「対応アプリ一覧」でアプリ別に切り替えられます。対応通知はタップでアプリを開き、縮小中のメイン通知は長押しして離すと内容を確認できます。通知の分類や内容は通知元の仕様によって変わります。LINE MUSICとAmazon Musicは「音楽」にまとめ、通知と再生表示を別々に設定できます。
 - **デザイン**　ブラックとLiquid Glassを選択できます。「位置・サイズ調節」で中央・左上のカメラ位置に合わせられます。
 
 通常のIslandは縦画面のロック解除中に表示されます。全機種・全アプリでの動作保証はありません。長時間同じ場所に表示するときは画面焼け対策を有効にしてください。
