@@ -35,6 +35,10 @@ The standard Island appears in portrait mode while your phone is unlocked. Compa
 
 [Browse the Android project for version 1.3.1](source/1.3.1). Open this folder in Android Studio with JDK 17 and Android SDK 35. The release signing key is private.
 
+### License
+
+Dot Island's original code, including [1.3.0](source/1.3.0) and [1.3.1](source/1.3.1), is available under the [MIT License](LICENSE). You may modify, redistribute and sell it without publishing your changes. Include the copyright and permission notices in all copies or substantial portions of the software. Third-party components remain subject to their own licenses.
+
 ### Feedback
 
 Tap **Feedback** on the home screen to draft an email. Remove any personal details or private notification content before sending.
@@ -77,6 +81,10 @@ Dot Island is an independent, unofficial app. It is not affiliated with Nothing 
 ### ソースコード
 
 [バージョン1.3.1のAndroidプロジェクト](source/1.3.1)を公開しています。JDK 17とAndroid SDK 35を用意し、このフォルダをAndroid Studioで開いてください。配布用の署名鍵は含まれません。
+
+### ライセンス
+
+[1.3.0](source/1.3.0) と [1.3.1](source/1.3.1) を含む Dot Island 独自のコードには [MIT ライセンス](LICENSE) を適用します。改変・再配布・販売などの商用利用が可能で、変更したソースコードの公開は任意です。ソフトウェアのコピーまたはその重要な部分には、著作権表示と許諾表示を含めてください。第三者のコンポーネントには、それぞれのライセンスが適用されます。
 
 ### お問い合わせ
 
