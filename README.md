@@ -1,4 +1,4 @@
-# Dot Island 1.3.0
+# Dot Island 1.3.1
 
 [English](#english) · [日本語](#日本語)
 
@@ -8,7 +8,7 @@ Skip a track or check who's calling without leaving your current app. Dot Island
 
 ### Installation
 
-1. Download [DotIsland-1.3.0.apk](https://github.com/RiRiN000421/Dot-Island/releases/download/v1.3.0/DotIsland-1.3.0.apk).
+1. Download [DotIsland-1.3.1.apk](https://github.com/RiRiN000421/Dot-Island/releases/download/v1.3.1/DotIsland-1.3.1.apk).
 2. Open the APK on a device running Android 8.0 or later.
 3. During setup, review why Dot Island requests permission to display over other apps and access notifications. If your device restricts a permission, features that rely on it will be unavailable.
 
@@ -22,6 +22,8 @@ Daily GitHub checks are enabled by default when notifications are allowed. Disab
 
 ### Using Dot Island
 
+- **Charging** — Expand to view estimated battery power, current, temperature and time to full when available.
+- **Shortcuts** — Under **Design**, choose your apps. Hold a compact Island to show them for up to 10 seconds, even with Always show Island off. Launching an app restores the previous display.
 - **Music** — Tap the Island to open playback controls. Tap the album art to open your music app.
 - **Calls** — The Island expands when it detects an incoming call. Answer and decline buttons appear when the calling app provides them. Tap outside to collapse. An arrow opens the app or notification shade.
 - **Notifications** — Choose which apps to show under **Displayed apps → Supported apps**. Tap a supported notification to preview it. Tap again to open the app. Swipe an expanded item left or right to hide it from both views. Content depends on the sending app. LINE MUSIC and Amazon Music are listed under **Music** only, with separate switches for notifications and playback.
@@ -31,7 +33,7 @@ The standard Island appears in portrait mode while your phone is unlocked. Compa
 
 ### Source code
 
-[Browse the Android project for version 1.3.0](source/1.3.0). Open this folder in Android Studio with JDK 17 and Android SDK 35. The release signing key is private.
+[Browse the Android project for version 1.3.1](source/1.3.1). Open this folder in Android Studio with JDK 17 and Android SDK 35. The release signing key is private.
 
 ### Feedback
 
@@ -49,7 +51,7 @@ Dot Island is an independent, unofficial app. It is not affiliated with Nothing 
 
 ### インストール
 
-[DotIsland-1.3.0.apk をダウンロード](https://github.com/RiRiN000421/Dot-Island/releases/download/v1.3.0/DotIsland-1.3.0.apk)して開いてください。
+[DotIsland-1.3.1.apk をダウンロード](https://github.com/RiRiN000421/Dot-Island/releases/download/v1.3.1/DotIsland-1.3.1.apk)して開いてください。
 
 - Android 8.0 以上が対象です。端末やOSによって利用できる機能は異なります。
 - 画面上部の表示と通知アクセスについて、初回設定で用途を確認してください。端末の制限で許可できない場合は、該当機能は利用できません。
@@ -63,6 +65,8 @@ Dot Island is an independent, unofficial app. It is not affiliated with Nothing 
 
 ### 使い方
 
+- **充電**　展開すると、バッテリー側の推定電力、電流、電池温度、満充電までの目安のうち取得できる項目を表示します。
+- **ショートカット**　「デザイン」でアプリを選び、縮小中のIslandを長押しすると、常時表示がオフでも最大10秒間表示します。アプリを開くと元の表示に戻ります。
 - **音楽**　Islandをタップして再生操作を開き、ジャケットをタップすると再生元アプリへ移動できます。
 - **着信**　着信として認識した通知を拡大します。応答・拒否は通知元が対応する場合に使えます。枠外をタップすると縮小します。↗付きの操作は元のアプリや通知欄を開きます。
 - **通知**　「表示アプリ」→「対応アプリ一覧」でアプリ別に切り替えられます。対応通知はタップで内容を確認し、もう一度タップするとアプリが開きます。展開した項目を左右にスワイプすると縮小時も非表示になります。通知の分類や内容は通知元の仕様によって変わります。LINE MUSICとAmazon Musicは「音楽」にまとめ、通知と再生表示を別々に設定できます。
@@ -72,7 +76,7 @@ Dot Island is an independent, unofficial app. It is not affiliated with Nothing 
 
 ### ソースコード
 
-[バージョン1.3.0のAndroidプロジェクト](source/1.3.0)を公開しています。JDK 17とAndroid SDK 35を用意し、このフォルダをAndroid Studioで開いてください。配布用の署名鍵は含まれません。
+[バージョン1.3.1のAndroidプロジェクト](source/1.3.1)を公開しています。JDK 17とAndroid SDK 35を用意し、このフォルダをAndroid Studioで開いてください。配布用の署名鍵は含まれません。
 
 ### お問い合わせ
 
