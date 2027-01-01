@@ -1,4 +1,4 @@
-# Dot Island 1.2.0
+# Dot Island 1.3.0
 
 [English](#english) · [日本語](#日本語)
 
@@ -8,7 +8,7 @@ Skip a track or check who's calling without leaving your current app. Dot Island
 
 ### Installation
 
-1. Download [DotIsland-1.2.0.apk](https://github.com/RiRiN000421/Dot-Island/releases/download/v1.2.0/DotIsland-1.2.0.apk).
+1. Download [DotIsland-1.3.0.apk](https://github.com/RiRiN000421/Dot-Island/releases/download/v1.3.0/DotIsland-1.3.0.apk).
 2. Open the APK on a device running Android 8.0 or later.
 3. During setup, review why Dot Island requests permission to display over other apps and access notifications. If your device restricts a permission, features that rely on it will be unavailable.
 
@@ -18,13 +18,13 @@ Under **Design**, select **Compact size** and turn off **Integrate with camera**
 
 On the home screen, **Accessibility settings** shows whether Dot Island’s accessibility service is on and opens Android settings. Tap **Check for updates** to check GitHub for a newer version.
 
-Daily GitHub checks are enabled by default when notifications are allowed. Disable them under **System settings → Software update**. Enable **Design → Always show Island** to keep the capsule visible while idle.
+Daily GitHub checks are enabled by default when notifications are allowed. Disable them under **System settings → Software update**. Enable **Design → Always show Island** to keep the capsule visible while idle. You can also assign left and right app shortcuts there.
 
 ### Using Dot Island
 
 - **Music** — Tap the Island to open playback controls. Tap the album art to open your music app.
-- **Calls** — The Island expands when it detects an incoming call. Answer and decline buttons appear when the calling app provides them.
-- **Notifications** — Choose which apps to show under **Displayed apps → Supported apps**. Tap a supported notification to open its app, or hold and release the main compact notification to preview it. Content depends on the sending app. LINE MUSIC and Amazon Music are listed under **Music** only, with separate switches for notifications and playback.
+- **Calls** — The Island expands when it detects an incoming call. Answer and decline buttons appear when the calling app provides them. Tap outside to collapse. An arrow opens the app or notification shade.
+- **Notifications** — Choose which apps to show under **Displayed apps → Supported apps**. Tap a supported notification to preview it. Tap again to open the app. Swipe an expanded item left or right to hide it from both views. Content depends on the sending app. LINE MUSIC and Amazon Music are listed under **Music** only, with separate switches for notifications and playback.
 - **Design** — Choose Black or Liquid Glass. Under **Position & size**, align the Island with a centered or top-left camera cutout.
 
 The standard Island appears in portrait mode while your phone is unlocked. Compatibility varies by device, Android version, and app. Enable burn-in protection if you keep the Island visible for long periods.
@@ -45,7 +45,7 @@ Dot Island is an independent, unofficial app. It is not affiliated with Nothing 
 
 ### インストール
 
-[DotIsland-1.2.0.apk をダウンロード](https://github.com/RiRiN000421/Dot-Island/releases/download/v1.2.0/DotIsland-1.2.0.apk)して開いてください。
+[DotIsland-1.3.0.apk をダウンロード](https://github.com/RiRiN000421/Dot-Island/releases/download/v1.3.0/DotIsland-1.3.0.apk)して開いてください。
 
 - Android 8.0 以上が対象です。端末やOSによって利用できる機能は異なります。
 - 画面上部の表示と通知アクセスについて、初回設定で用途を確認してください。端末の制限で許可できない場合は、該当機能は利用できません。
@@ -55,13 +55,13 @@ Dot Island is an independent, unofficial app. It is not affiliated with Nothing 
 
 ホームの「ユーザー補助設定」でDot Islandのオン・オフを確認し、Androidの設定を開けます。「アップデートを確認」をタップすると、GitHubで最新版を確認します。
 
-通知を許可すると、初期設定では約1日1回GitHubに接続して更新を確認します。「システム設定 → ソフトウェアアップデート」で停止できます。「デザイン → Islandを常に表示」で待機中も表示できます。
+通知を許可すると、初期設定では約1日1回GitHubに接続して更新を確認します。「システム設定 → ソフトウェアアップデート」で停止できます。「デザイン → Islandを常に表示」で待機中も表示できます。左右のショートカットに好きなアプリを割り当てられます。
 
 ### 使い方
 
 - **音楽**　Islandをタップして再生操作を開き、ジャケットをタップすると再生元アプリへ移動できます。
-- **着信**　着信として認識した通知を拡大します。応答・拒否は通知元が対応する場合に使えます。
-- **通知**　「表示アプリ」→「対応アプリ一覧」でアプリ別に切り替えられます。対応通知はタップでアプリを開き、縮小中のメイン通知は長押しして離すと内容を確認できます。通知の分類や内容は通知元の仕様によって変わります。LINE MUSICとAmazon Musicは「音楽」にまとめ、通知と再生表示を別々に設定できます。
+- **着信**　着信として認識した通知を拡大します。応答・拒否は通知元が対応する場合に使えます。枠外をタップすると縮小します。↗付きの操作は元のアプリや通知欄を開きます。
+- **通知**　「表示アプリ」→「対応アプリ一覧」でアプリ別に切り替えられます。対応通知はタップで内容を確認し、もう一度タップするとアプリが開きます。展開した項目を左右にスワイプすると縮小時も非表示になります。通知の分類や内容は通知元の仕様によって変わります。LINE MUSICとAmazon Musicは「音楽」にまとめ、通知と再生表示を別々に設定できます。
 - **デザイン**　ブラックとLiquid Glassを選択できます。「位置・サイズ調節」で中央・左上のカメラ位置に合わせられます。
 
 通常のIslandは縦画面のロック解除中に表示されます。全機種・全アプリでの動作保証はありません。長時間同じ場所に表示するときは画面焼け対策を有効にしてください。
