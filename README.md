@@ -29,6 +29,10 @@ Daily GitHub checks are enabled by default when notifications are allowed. Disab
 
 The standard Island appears in portrait mode while your phone is unlocked. Compatibility varies by device, Android version, and app. Enable burn-in protection if you keep the Island visible for long periods.
 
+### Source code
+
+[Browse the Android project for version 1.3.0](source/1.3.0). Open this folder in Android Studio with JDK 17 and Android SDK 35. The release signing key is private.
+
 ### Feedback
 
 Tap **Feedback** on the home screen to draft an email. Remove any personal details or private notification content before sending.
@@ -65,6 +69,10 @@ Dot Island is an independent, unofficial app. It is not affiliated with Nothing 
 - **デザイン**　ブラックとLiquid Glassを選択できます。「位置・サイズ調節」で中央・左上のカメラ位置に合わせられます。
 
 通常のIslandは縦画面のロック解除中に表示されます。全機種・全アプリでの動作保証はありません。長時間同じ場所に表示するときは画面焼け対策を有効にしてください。
+
+### ソースコード
+
+[バージョン1.3.0のAndroidプロジェクト](source/1.3.0)を公開しています。JDK 17とAndroid SDK 35を用意し、このフォルダをAndroid Studioで開いてください。配布用の署名鍵は含まれません。
 
 ### お問い合わせ
 

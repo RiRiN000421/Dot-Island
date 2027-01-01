@@ -1,0 +1,60 @@
+package com.example.nothingisland
+fun main(){
+ fun dl(id:String="com.android.chrome",channel:String="downloads",value:Int=1,total:Int=4,
+        active:Boolean=true,body:String="",unknown:Boolean=false)=
+    ActivityHints.download(id,channel,active,"track.zip",body,value,total,unknown,true)
+ check(dl()?.compact=="25%")
+ check(dl(value=0)?.compact=="0%")
+ check(dl(value=4,active=false)?.temporary==true)
+ check(dl(value=Int.MAX_VALUE,total=Int.MAX_VALUE)?.compact=="100%")
+ check(dl(value=0,total=0,unknown=true)?.compact=="…")
+ check(dl(channel="",body="ダウンロード中 45%",value=-1,total=0)?.compact=="45%")
+ check(dl(id="com.android.providers.downloads",channel="")?.compact=="25%")
+ check(dl(channel="uploads")==null)
+ check(dl(channel="downloads",body="Uploading")==null)
+ check(dl(channel="misc")==null)
+ check(dl(active=false,total=0,value=-1)==null)
+ check(dl(channel="Quick Share download")==null)
+ println("PASS download percentages, pending, completion, upload and unrelated notification filtering")
+
+ fun parse(pkg:String,category:String?,body:String,ongoing:Boolean=false,channel:String="",progress:Int=-1,max:Int=0)=
+  ActivityHints.classify(pkg,category,channel,ongoing,"",body,"",progress,max,true)
+ for(app in listOf(ActivityHints.LINE,ActivityHints.DISCORD)){
+  val msg=checkNotNull(parse(app,"msg","PRIVATE MESSAGE 着信中"))
+  check(msg.temporary&&!msg.call&&"PRIVATE" !in msg.toString())
+  check(parse(app,"call","着信中")?.call==true)
+  check(parse(app,null,"voice connected",true,"voice")?.call==true)
+  check(parse(app,"missed_call","")?.temporary==true)
+  check(parse(app,"transport","")==null)
+ }
+ for(k in listOf("navigation","maps_nav","timer","stopwatch"))check(!ActivityHints.available(k))
+ for(k in listOf("music","alarm","bluetooth","line","discord","quickshare"))check(ActivityHints.available(k))
+ val maps=ActivityHints.MAPS
+ check(parse(maps,"navigation","道なり")?.compact=="")
+ check(parse(maps,"navigation","↰ 80m")?.let{it.glyph=="nav_left" && it.compact=="80m"}==true)
+ check(parse(maps,"navigation","右に曲がる 1.5 km")?.let{it.glyph=="nav_right" && it.compact=="1500m"}==true)
+ check(parse(maps,"navigation","２００メートル先を右に進む")?.let{it.glyph=="nav_right" && it.compact=="200m"}==true)
+ check(parse(maps,"navigation","道なりに1.2キロメートル")?.compact=="1200m")
+ val turn=checkNotNull(parse(maps,"navigation","３００ ｍ 先を左折"))
+ check(turn.glyph=="nav_left"&&turn.compact=="300m")
+ check(parse(maps,"navigation","Turn right in 1.3 km")?.glyph=="nav_right")
+ check(parse(maps,"navigation","Continue straight for 300 ft")?.compact=="91m")
+ check(parse(maps,null,"10 km",true,"navigation")?.kind=="navigation")
+ check(parse(maps,null,"Nearby stores 300 m")==null)
+ check(parse(maps,"navigation","Main Street")?.glyph=="navigation")
+ fun nav(hint:String)=checkNotNull(ActivityHints.classify(maps,"navigation","",true,"そのまま進む","残り 12 km","",-1,0,true,hint))
+ check(nav("２００ ｍ").let{it.glyph=="nav_straight" && it.compact=="200m"})
+ check(nav("1,500 m").compact=="1500m")
+ check(nav("0.4 kilometres").compact=="400m")
+ check(parse(maps,"navigation","国道を進む 50メートル")?.glyph=="nav_straight")
+ check(parse(maps,"navigation","⬆ 100 m")?.glyph=="nav_straight")
+ val gms="com.google.android.gms"
+ check(parse(gms,"progress","送信中",true,"nearby_sharing",1,4)?.compact=="25%")
+ check(parse(gms,null,"Quick Share 受信中 ６０％",true)?.compact=="60%")
+ check(parse(gms,null,"Quick Share 受信しました")?.temporary==true)
+ check(parse(gms,null,"Quick Share transfer failed")?.compact=="×")
+ check(parse(gms,null,"Quick Share is visible")==null)
+ check(parse(gms,null,"Downloading 70%",true,"system",70,100)==null)
+ check(parse("other","progress","Quick Share 60%")==null)
+ println("PASS: calls, private message bodies, directions, distance, transfer states, unrelated notifications")
+}
